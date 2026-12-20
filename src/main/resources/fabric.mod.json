@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "selfhealthindicator",
+  "version": "${version}",
+  "name": "SelfHealthIndicator",
+  "description": "Lightweight client-side addon for ZakoHealthIndicator that displays your own HP right below your opponent's health during PvP.",
+  "authors": [
+    "slavaslava10201"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/selfhealthindicator/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "me.selfhealthindicator.Main"
+    ]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.11"
+  }
+}
